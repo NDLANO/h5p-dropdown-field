@@ -16,7 +16,8 @@ export default class DropdownFieldApp extends H5P.EventDispatcher {
     super();
 
     Util.addMixins(
-      DropdownFieldApp, [QuestionTypeContract, XAPI]
+      DropdownFieldApp,
+      [QuestionTypeContract, XAPI]
     );
 
     // Sanitize parameters
